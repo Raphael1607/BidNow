@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details - BidNow</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="./css/productDetails.css" />
+</head>
+<body>
+
+  <header>
+  <a href="/">Home</a>
+
+  <div class="authenticatedSection" style="display: none;">
+    <a href="/addProduct.html">Create Product</a>
+    <a href="/myProducts.html">My Products</a>
+    <a href="/myBids.html">My Bids</a>
+    <a href="/profile.html">Profile Page</a>
+       <a href="/amazon.html">Amazon Search</a>
+    <a href="#" id="logoutLink">Logout</a>
+  </div>
+
+  <div class="unauthenticatedSection" style="display: none;">
+    <a href="/login.html">Login</a>
+    <a href="/register.html">Register</a>
+  </div>
+</header>
+
+
+
+  <h1 class="authenticatedSection">Product Details</h1>
+
+  <section class="authenticatedSection">
+    <div id="productDetails"></div>
+    <div id="bidStats"></div>
+    <div id="auctionResult"></div>
+    <div id="placeBidSection"></div>
+  </section>
+
+  <section class="unauthenticatedSection">
+    <p>You must <a href="/login.html">login</a> to view product details.</p>
+  </section>
+
+  <script src="./js/jquery.min.js"></script>
+  <script src="./js/auth.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="./js/productDetails.js"></script>
+</body>
+</html>

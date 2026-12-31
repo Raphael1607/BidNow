@@ -1,0 +1,42 @@
+h1 {
+    color:blue;
+}
+article {
+    background-color: bisque;
+    border: 1px solid black;
+    padding:0.5rem;
+    margin:0.5rem;
+}
+#statusMessage {
+    color: red;
+}
+
+/* === Navbar / Header Styling === */
+header {
+  background-color: #343a40;
+  padding: 18px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+header a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+  font-size: 22px; /* Increased from 16px */
+}
+
+header a:hover {
+  text-decoration: underline;
+  color: #ffc107;
+}
+
+/* Group links into row */
+header .authenticatedSection,
+header .unauthenticatedSection {
+  display: flex;
+  gap: 20px;
+}

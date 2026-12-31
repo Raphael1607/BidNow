@@ -1,0 +1,355 @@
+/* ============================
+   BIDNOW - HOME PAGE
+   ============================ */
+
+:root {
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --navy: #0f172a;
+  --text: #1e293b;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --background: #f1f5f9;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--background);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+}
+
+/* Navigation bar */
+
+header {
+  min-height: 72px;
+  padding: 16px 5%;
+  background: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 3px 15px rgba(15, 23, 42, 0.12);
+}
+
+header a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 7px;
+  transition: 0.2s ease;
+}
+
+header a:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+header > a {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+header > a[href="/"] {
+  background: var(--primary);
+}
+
+header .authenticatedSection,
+header .unauthenticatedSection {
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Page heading */
+
+h1 {
+  max-width: 1440px;
+  margin: 38px auto 24px;
+  padding: 0 32px;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  color: var(--navy);
+  line-height: 1.2;
+}
+
+/* Search form */
+
+#searchForm {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 1376px;
+  margin: 0 auto 32px;
+  padding: 22px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+#searchForm input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 18px;
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--text);
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  transition: 0.2s ease;
+}
+
+#searchForm input::placeholder {
+  color: #94a3b8;
+}
+
+#searchForm input[type="text"]:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: var(--white);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+#searchForm input[type="submit"] {
+  padding: 14px 30px;
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#searchForm input[type="submit"]:hover {
+  background: var(--primary-hover);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+/* Product grid */
+
+.products {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  padding: 0 32px 40px;
+  width: 100%;
+}
+
+/* Product cards */
+
+.products article {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 16px;
+  margin: 0;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.products article:hover {
+  transform: translateY(-5px);
+  border-color: #bfdbfe;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.10);
+}
+
+/* Remove unnecessary spacing */
+
+.products article > br {
+  display: none;
+}
+
+/* Product images */
+
+.products article img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: #f8fafc;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+
+/* Product name */
+
+.products article h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin: 0 0 14px;
+  line-height: 1.4;
+  text-transform: capitalize;
+  overflow-wrap: anywhere;
+}
+
+/* Product information */
+
+.products article div {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  background: #f8fafc;
+  border-radius: 10px;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+/* Auction status badges */
+
+.status-badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.open {
+  background: #dcfce7;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+}
+
+.status-badge.closed {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+/* View details button */
+
+.products article > a {
+  display: block;
+  margin-top: auto;
+  padding: 12px 16px;
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  width: 100%;
+  transition: 0.2s ease;
+}
+
+.products article > a:hover {
+  background: var(--primary-hover);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+/* Empty search results */
+
+.products > p {
+  grid-column: 1 / -1;
+  padding: 48px 24px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* Keep content away from screen edges */
+
+@media (max-width: 1440px) {
+  #searchForm {
+    margin-left: 32px;
+    margin-right: 32px;
+  }
+}
+
+/* Laptop screens */
+
+@media (max-width: 1100px) {
+  .products {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Tablets */
+
+@media (max-width: 850px) {
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0 24px 32px;
+  }
+
+  h1 {
+    padding: 0 24px;
+  }
+
+  #searchForm {
+    margin-left: 24px;
+    margin-right: 24px;
+  }
+}
+
+/* Mobile devices */
+
+@media (max-width: 600px) {
+  header {
+    padding: 14px 18px;
+  }
+
+  header a {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  h1 {
+    font-size: 26px;
+    padding: 0 16px;
+    margin-top: 28px;
+  }
+
+  #searchForm {
+    flex-direction: column;
+    margin: 0 16px 24px;
+    padding: 16px;
+  }
+
+  #searchForm input {
+    width: 100%;
+  }
+
+  .products {
+    grid-template-columns: 1fr;
+    padding: 0 16px 24px;
+  }
+
+  .products article img {
+    height: 240px;
+  }
+}

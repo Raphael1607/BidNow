@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bidding Assistant – Research Market Prices</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="./css/amazon.css" />
+</head>
+<body>
+
+<header>
+  <a href="/">Home</a>
+  <div class="authenticatedSection" style="display: none;">
+    <a href="/addProduct.html">Create Product</a>
+    <a href="/myProducts.html">My Products</a>
+    <a href="/myBids.html">My Bids</a>
+    <a href="/profile.html">Profile Page</a>
+       <a href="/amazon.html">Amazon Search</a>
+    <a href="#" id="logoutLink">Logout</a>
+  </div>
+  <div class="unauthenticatedSection" style="display: none;">
+    <a href="/login.html">Login</a>
+    <a href="/register.html">Register</a>
+  </div>
+</header>
+
+<div class="authenticatedSection">
+  <h1>Check Market Prices Before You Bid</h1>
+  <p class="info-text">
+    Search for similar products on Amazon to estimate a fair starting bid/bid price. This helps you stay competitive and informed.
+  </p>
+
+
+  <form id="searchForm">
+    <input type="text" name="q" id="searchInput" placeholder="Search Amazon products..." required>
+    <button type="submit">Search</button>
+  </form>
+
+
+  <div class="products"></div>
+</div>
+
+<div class="unauthenticatedSection">
+  <p>
+    You must <a href="/login.html">login</a> to search Amazon products.
+  </p>
+</div>
+
+<script src="./js/jquery.min.js"></script>
+<script src="./js/auth.js"></script>
+<script src="./js/amazon.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - BidNow</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+   <link rel="stylesheet" href="./css/login.css" />
+</head>
+<body>
+
+  <!-- <header>
+    <a href="/">Home</a>
+    <a href="/login.html">Login</a>
+    <a href="/register.html">Register</a>
+  </header> -->
+
+  <h1>Login to BidNow</h1>
+
+  
+  <form id="loginForm">
+    <label for="user_id">User ID:</label>
+    <input type="text" name="user_id" id="user_id" required><br>
+
+    <label for="password">Password:</label>
+    <input type="password" name="password" id="password" required><br>
+
+    <input type="submit" value="Login">
+  </form>
+
+  <div id="statusMessage"></div>
+
+  <p>
+    New user? Click <a href="/register.html">here</a> to register for an account.
+  </p>
+
+  <script src="./js/jquery.min.js"></script>
+  <script src="./js/auth.js"></script> 
+</body>
+</html>

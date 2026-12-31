@@ -1,0 +1,47 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BidNow - Home</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/index.css">
+
+  </head>
+  <body>
+
+  <header>
+  <a href="/">Home</a>
+
+  <div class="authenticatedSection" style="display: none;">
+    <a href="/addProduct.html">Create Product</a>
+    <a href="/myProducts.html">My Products</a>
+    <a href="/myBids.html">My Bids</a>
+    <a href="/profile.html">Profile Page</a>
+    <a href="/amazon.html">Amazon Search</a>
+
+    <a href="#" id="logoutLink">Logout</a>
+  </div>
+
+  <div class="unauthenticatedSection" style="display: none;">
+    <a href="/login.html">Login</a>
+    <a href="/register.html">Register</a>
+  </div>
+</header>
+
+
+
+    <h1>Welcome to BidNow</h1>
+  <form id="searchForm">
+    <input type="text" name="query" placeholder="Search by product name or category" required>
+    <input type="submit" value="Search">
+  </form>
+    <section class="products">
+
+    </section>
+
+    <script src="./js/jquery.min.js"></script>
+    <script src="./js/auth.js"></script> 
+    <script src="./js/index.js"></script>
+  </body>
+  </html>

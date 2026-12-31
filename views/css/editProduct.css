@@ -1,0 +1,72 @@
+/* Wrapper for form and delete button */
+.edit-form-wrapper {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  box-sizing: border-box;
+}
+
+/* Edit form styling */
+form#editProductForm label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+form#editProductForm input[type="text"],
+form#editProductForm input[type="number"] {
+  width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+form#editProductForm input[type="submit"] {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 16px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+form#editProductForm input[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+/* Delete button */
+#deleteProductBtn {
+  display: block;
+  margin: 20px auto 0;
+  background-color: #dc3545;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+#deleteProductBtn:hover {
+  background-color: #c82333;
+}
+
+/* Status message */
+.edit-form-wrapper #statusMessage {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+  color: #d9534f;
+}

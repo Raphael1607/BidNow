@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Product</title> 
+  <link rel="stylesheet" href="./css/styles.css" />
+ <link rel="stylesheet" href="./css/addProduct.css" />
+</head>
+ 
+<body>
+ 
+ <header>
+  <a href="/">Home</a>
+
+  <div class="authenticatedSection" style="display: none;">
+    <a href="/addProduct.html">Create Product</a>
+    <a href="/myProducts.html">My Products</a>
+    <a href="/myBids.html">My Bids</a>
+    <a href="/profile.html">Profile Page</a>
+       <a href="/amazon.html">Amazon Search</a>
+    <a href="#" id="logoutLink">Logout</a>
+  </div>
+
+  <div class="unauthenticatedSection" style="display: none;">
+    <a href="/login.html">Login</a>
+    <a href="/register.html">Register</a>
+  </div>
+</header>
+
+
+
+  <div class="authenticatedSection">
+    <h1>Add Product</h1>
+   <form id="addProductForm" enctype="multipart/form-data">
+  <label for="name">Name:</label>
+<input type="text" id="productName" name="name" placeholder="e.g., iPhone 15 Pro Max" required><br>
+<small style="color: gray;">Please enter a specific product name for better suggested pricing.</small><br>
+
+
+
+  <label for="category">Category:</label>
+  <input type="text" name="category" required><br>
+
+  <label for="startingBid">Starting Bid:</label>
+  <input type="number" name="startingBid" required><br>
+
+  <p id="priceSuggestionNote" style="color: green; font-weight: bold;"></p>
+
+  <label for="endDate">End Date:</label>
+  <input type="date" name="endDate" required><br>
+
+  <label for="endTime">End Time:</label>
+  <input type="time" name="endTime" required><br>
+
+  <label for="image">Upload Image:</label>
+  <input type="file" name="image" accept="image/*"><br>
+
+  <button type="submit">Add Product</button>
+</form>
+
+    <div id="statusMessage"></div>
+  </div>
+
+ 
+  <div class="unauthenticatedSection">
+    <p>You are not allowed to add a new product. Please <a href="/login.html">login</a> first.</p>
+  </div>
+
+  <script src="./js/jquery.min.js"></script>
+  <script src="./js/auth.js"></script>
+  <script src="./js/addProduct.js"></script>
+</body>
+</html>

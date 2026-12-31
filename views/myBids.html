@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Bids - BidNow</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/mybids.css" />
+</head>
+<body>
+
+  <header>
+    <a href="/">Home</a>
+
+    <div class="authenticatedSection" style="display: none;">
+      <a href="/addProduct.html">Add New Product</a>
+      <a href="/myProducts.html">My Products</a>
+      <a href="/myBids.html">My Bids</a>
+      <a href="/profile.html">My Profile</a>
+         <a href="/amazon.html">Amazon Search</a>
+      <a href="#" id="logoutLink">Logout</a>
+    </div>
+
+    <div class="unauthenticatedSection" style="display: none;">
+      <a href="/login.html">Login</a>
+      <a href="/register.html">Register</a>
+    </div>
+  </header>
+
+  <h1>My Bids</h1>
+  <section class="bids"></section>
+  <div id="statusMessage"></div>
+
+  <script src="./js/jquery.min.js"></script>
+  <script src="./js/auth.js"></script>
+  <script src="./js/myBids.js"></script>
+</body>
+</html>
